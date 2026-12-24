@@ -1,0 +1,6 @@
+{
+  "name": "Friday",
+  "description": "Fast AI voice and task assistant inspired by Stark HUD with instant replies and quick Android actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

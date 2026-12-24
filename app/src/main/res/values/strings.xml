@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Friday</string>
+    <string name="brand_subtitle">TACTICAL AI INTERFACE</string>
+    <string name="nav_core">Core</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_intel">Intel</string>
+
+    <string name="status_ready">READY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">THINKING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_executing">EXECUTING</string>
+    <string name="status_error">FAULT</string>
+
+    <string name="command_hint">Ask or command Friday…</string>
+    <string name="action_send">Send command</string>
+    <string name="action_mic_start">Start voice command</string>
+    <string name="action_mic_stop">Stop listening</string>
+    <string name="action_stop_speaking">Stop speech</string>
+    <string name="action_copy">Copy reply</string>
+    <string name="action_speak">Speak reply</string>
+    <string name="action_clear_chat">Clear session</string>
+    <string name="action_toggle_tts">Toggle voice replies</string>
+    <string name="action_core_tap_hint">Tap core to speak</string>
+    <string name="action_core_listening_hint">Listening… tap to stop</string>
+    <string name="action_core_thinking_hint">Processing fast reply…</string>
+    <string name="action_core_speaking_hint">Speaking… tap to silence</string>
+
+    <string name="error_mic_permission">Microphone permission is needed for voice commands. You can still type below.</string>
+    <string name="error_speech_unavailable">Voice recognition is not available on this device.</string>
+    <string name="error_empty_response">Friday received an empty response. Please try again.</string>
+    <string name="error_timeout">Response timed out. Please try again.</string>
+
+    <string name="actions_title">Quick Actions</string>
+    <string name="actions_subtitle">One-tap phone tasks executed in milliseconds</string>
+    <string name="actions_telemetry_header">DEVICE TELEMETRY</string>
+    <string name="actions_timers_header">INSTANT TIMERS</string>
+    <string name="actions_tools_header">SYSTEM CONTROLS</string>
+    <string name="actions_custom_alarm">Set Alarm</string>
+    <string name="actions_web_search">Web Search</string>
+    <string name="actions_dial_title">Quick Dial</string>
+    <string name="actions_calc_title">Fast Math</string>
+
+    <string name="intel_title">System Intel</string>
+    <string name="intel_subtitle">Tune response speed, voice &amp; routing</string>
+    <string name="intel_mode_header">RESPONSE MODE</string>
+    <string name="intel_voice_header">VOICE &amp; ROUTING</string>
+    <string name="intel_diagnostics_header">DIAGNOSTICS</string>
+    <string name="intel_auto_speak">Auto-Speak Replies</string>
+    <string name="intel_auto_speak_desc">Read Friday responses aloud automatically</string>
+    <string name="intel_local_routing">Instant Local Execution</string>
+    <string name="intel_local_routing_desc">Run flashlight, timers, math &amp; app launches in under 10ms without network wait</string>
+    <string name="intel_speech_rate">Speech Rate</string>
+    <string name="intel_test_voice">Test Voice</string>
+    <string name="intel_clear_session">Clear Session History</string>
+
+    <string name="copied_toast">Copied to clipboard</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">Execute</string>
+</resources>
